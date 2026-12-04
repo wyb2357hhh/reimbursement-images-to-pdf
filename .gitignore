@@ -1,0 +1,9 @@
+node_modules/
+/.piptmp*/
+/.pydev/
+/example for pc/
+/example for mobile/
+/test/ppl/
+/test/real_pipeline/
+/test/*.pdf
+/test/tmp*.js
